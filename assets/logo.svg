@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="56" viewBox="0 0 300 56">
+  <title>SpamGuard AI</title>
+  <path d="M24 3 45 11v15c0 13-9 22-21 27C12 48 3 39 3 26V11z" fill="#8B5CF6"/>
+  <path d="m14 27 7 7 14-15" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <text x="58" y="27" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="21" font-weight="700">SpamGuard AI</text>
+  <text x="59" y="45" fill="#94A3B8" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">MESSAGE SAFETY</text>
+</svg>

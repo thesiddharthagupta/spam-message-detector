@@ -1,0 +1,26 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 5
+
+[theme]
+base = "dark"
+primaryColor = "#8B5CF6"
+backgroundColor = "#0B1020"
+secondaryBackgroundColor = "#172033"
+textColor = "#F8FAFC"
+borderColor = "#293548"
+linkColor = "#38BDF8"
+baseRadius = "14px"
+metricValueFontSize = "1.75rem"
+showWidgetBorder = true
+paddingTop = "2rem"
+paddingBottom = "2rem"
+
+[theme.sidebar]
+backgroundColor = "#111827"
+secondaryBackgroundColor = "#172033"
+textColor = "#F8FAFC"
+borderColor = "#293548"
+paddingTop = "1rem"
